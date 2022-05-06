@@ -6,6 +6,9 @@
 
 ページ内のセクションはおおよそ辞書順になっています。
 
+適宜GitHub Wikiのサイドバーを使うとページジャンプがしやすいと思います↓\
+![image](https://user-images.githubusercontent.com/48763656/167218674-640a261a-8855-44ba-ac31-37ea35d9df71.png)
+
 ## .storybook
 
 [StoryBook](https://storybook.js.org) 用のコードを格納する。
@@ -55,12 +58,12 @@ nodeパッケージがインストールされる。
 全てのPageから利用されるComponentを格納する。
 ファイルとディレクトリがある。
 
-|||
+|| 説明 |
 |-|-|
-| ファイル ||
+| ファイル | --- |
 | LoadingPage.tsx | ロード時の「ぐるぐる」コンポーネント。 |
 | Theme.tsx | ChakraUIのカスタムテーマを定義している。<br>名前付けされた色("text.main" など)やボタンの挙動など。 |
-| ディレクトリ ||
+| ディレクトリ | --- |
 | Footer/ | Footerを構成するコンポーネント群とFooterそのものが格納されている。 |
 | Header/ | Headerを構成するコンポーネント群とHeaderそのものが格納されている。 |
 | Route/ | 要加筆 |
