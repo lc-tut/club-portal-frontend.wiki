@@ -1,3 +1,5 @@
+[[ Wiki Home | Home ]]
+
 稼働中のサイト\
 https://clubs.linux.it.teu.ac.jp/
 
