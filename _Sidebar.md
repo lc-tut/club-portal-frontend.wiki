@@ -1,5 +1,5 @@
-稼働中のサイト
+稼働中のサイト\
 https://clubs.linux.it.teu.ac.jp/
 
-バックエンドのリポジトリ
+バックエンドのリポジトリ\
 https://github.com/lc-tut/club-portal
