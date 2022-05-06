@@ -1,1 +1,1 @@
-Welcome to the club-portal-frontend wiki!
+club-portal-frontend 開発者用Wiki
