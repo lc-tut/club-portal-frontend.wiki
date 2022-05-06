@@ -1,4 +1,0 @@
-- components
-- hooks
-- pages
-...
