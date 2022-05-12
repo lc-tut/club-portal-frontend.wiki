@@ -1,5 +1,13 @@
 # club-portal-frontend 開発者用Wiki
 
+ClubPortal フロントエンド開発者Wikiへようこそ！
+
+稼働中のサイトはこちら\
+https://clubs.linux.it.teu.ac.jp
+
+バックエンドのリポジトリはこちら\
+https://github.com/lc-tut/club-portal
+
 ## ページ内リンク
 
 ### [[ 環境構築 | Setup ]]
