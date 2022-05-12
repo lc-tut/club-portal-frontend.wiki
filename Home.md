@@ -21,6 +21,6 @@
 - [[各ディレクトリ・ファイルの概要 | DirectoryFileDescription]]
 	- `component/global` セクション 表中 "Route"
 	- `hooks` セクション 表中 "useOutletUser"
-
+	- `types` セクション 表中 "svg.d.ts"
 
 WIP
