@@ -39,10 +39,13 @@ echo "pass" > (リポジトリのルート)/cfg/db_pass
 とすればOKです。
 > もちろん、パスワードは(`config.toml`の`mariadb_password=`と`db_pass`の内容が一致していれば)好きに変更してもらってOkです。
 
+最終的なフォルダ構成はこのようになります↓
+![image](https://gyazo.com/35f2d3f02e080a51579f049bbece3b22.png)
+
 ### docker-composeでAPIサーバーを起動
 
-もし `docker-compose` がインストールされていない場合は、各々の環境に合わせてインストールして下さい。
-[Docker Compose のインストール - docs.docker.jp](https://docs.docker.jp/compose/install.html)
+もし `docker-compose` がインストールされていない場合は、各々の環境に合わせてインストールして下さい。\
+[Docker Compose のインストール](https://docs.docker.jp/compose/install.html)
 
 ターミナルに `docker-compose --version` と打ち、バージョン情報が表示されればOKです。
 
@@ -61,8 +64,21 @@ docker-compose down
 > [Composeファイル 互換表](https://docs.docker.jp/compose/compose-file/compose-versioning.html#compose-file-compatibility-matrix)
 
 ## フロントエンド (WIP)
-- 「yarn」そのものをインストールをする
-  - ターミナルに `yarn --version` と入力し、バージョン情報が出てくればOK
+
+### リポジトリのクローン
+
+まずはフロントエンドのリポジトリをクローンします。
+```
+git clone git@github.com:lc-tut/club-portal-frontend.git
+```
+
+### yarnの準備
+
+もしあなたの環境に `yarn` がインストールされていない場合はインストールして下さい。\
+[Installation (Yarn1系)](https://classic.yarnpkg.com/en/docs/install#debian-stable)
+
+ターミナルに `yarn --version` と入力してバージョン情報が表示されればOKです。
+
 - このリポジトリを `clone` する
 - リポジトリのディレクトリに移動し、 `yarn` を実行する
   - これによってnode_modulesがインストールされる
