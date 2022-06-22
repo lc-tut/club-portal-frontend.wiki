@@ -10,7 +10,7 @@
 ページ内のセクションはおおよそ辞書順になっています。
 
 適宜GitHub Wikiのサイドバーを使うとページジャンプがしやすいと思います↓\
-![image](https://user-images.githubusercontent.com/48763656/167218674-640a261a-8855-44ba-ac31-37ea35d9df71.png)
+![image](https://user-images.githubusercontent.com/48763656/174991547-91af48fd-8c2f-4cae-8603-9782d3537c6c.png)
 
 ## .storybook
 
