@@ -9,6 +9,7 @@ https://linuxclub.kibe.la/notes/3119
 ## 大まかな流れ
 
 - デプロイ先サーバーに公開鍵を登録
+- `yarn run build:prod` で `dist` ディレクトリを生成
 - scpで `dist` ディレクトリ以下のファイルを転送する
 - サーバーにssh接続
 - 転送されたファイル一式を展開し、適切な場所に配置する
