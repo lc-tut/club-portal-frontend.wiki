@@ -64,7 +64,7 @@ docker-compose down
 > もしDockerのバージョンの古さが原因でエラーが出た場合は、docker や docker-compose のアップデートをして下さい。\
 > [Composeファイル 互換表](https://docs.docker.jp/compose/compose-file/compose-versioning.html#compose-file-compatibility-matrix)
 
-## フロントエンド (WIP)
+## フロントエンド
 
 ### リポジトリのクローン
 
