@@ -19,14 +19,8 @@ git clone git@github.com:lc-tut/club-portal.git
 ### 設定ファイルの作成
 
 次に、設定ファイル `config.toml` を作成します。
-詳細は以下のKibela記事をご覧ください
+詳細は以下のKibela記事をご覧ください\
 https://linuxclub.kibe.la/notes/2938
-
-> adminの方は、以下の場所から `config.toml` をダウンロードし、開発者に渡して下さい。
-> ```
-> (GoogleDriveの)
-> club_admin/common_ClubPortal/backend_secret/config.toml
-> ```
 
 `config.toml` を入手できたら、それを `(リポジトリのルート)/cfg/` に置いて下さい。
 
