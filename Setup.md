@@ -19,8 +19,8 @@ git clone git@github.com:lc-tut/club-portal.git
 ### 設定ファイルの作成
 
 次に、設定ファイル `config.toml` を作成します。
-このファイルにはシークレット情報が含まれているので、LinuxClubのadminのみがアクセスできるGoogleDriveに保存してあります。
-部長や会計など、club_adminフォルダにアクセスできる人にお願いしてファイルを貰って下さい。
+詳細は以下のKibela記事をご覧ください
+https://linuxclub.kibe.la/notes/2938
 
 > adminの方は、以下の場所から `config.toml` をダウンロードし、開発者に渡して下さい。
 > ```
