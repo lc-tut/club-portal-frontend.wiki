@@ -19,6 +19,8 @@
 コンポーネントごとのStoryBook用ファイルは
 `*.stories.tsx` という名前で [src/components](#components) 以下の各ディレクトリに作成される。
 
+Storybook のページ: https://blog.linux.it.teu.ac.jp/club-portal-frontend
+
 ## dist
 
 `yarn run build:prod` の出力先で、デプロイに必要なファイル一式が格納される。
