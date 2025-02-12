@@ -21,7 +21,7 @@ git clone git@github.com:lc-tut/club-portal.git
 次に、設定ファイル `config.toml` を作成します。
 詳細は以下のKibela記事をご覧ください\
 https://linuxclub.kibe.la/notes/2938
-または、こちらのesa
+## [または、こちらのesa(推奨)](https://linuxclub.esa.io/posts/15)
 https://linuxclub.esa.io/posts/15
 
 `config.toml` を入手できたら、それを `(リポジトリのルート)/cfg/` に置いて下さい。
