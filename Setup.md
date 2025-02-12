@@ -50,10 +50,10 @@ echo "pass" > (リポジトリのルート)/cfg/db_pass
 
 ```
 起動:
-docker-compose up -d --build
+docker compose up -d --build
 
 停止:
-docker-compose down
+docker compose down
 ```
 
 > `docker-compose.yaml` では 「docker-composeファイル」のバージョンを `version: "3.8"` と指定しています。
